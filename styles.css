@@ -1,0 +1,619 @@
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body{
+
+    background:#050b18;
+    color:white;
+    display:flex;
+    min-height:100vh;
+    overflow-x:hidden;
+
+}
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.sidebar{
+
+    width:240px;
+    height:100vh;
+
+    background:#020817;
+
+    position:fixed;
+    left:0;
+    top:0;
+
+    padding:30px 20px;
+
+    border-right:1px solid rgba(255,255,255,0.05);
+
+    z-index:100;
+
+}
+
+/* LOGO */
+
+.logo{
+
+    margin-bottom:45px;
+
+}
+
+.logo h2{
+
+    color:#38bdf8;
+    font-size:28px;
+    font-weight:bold;
+
+}
+
+/* MENÚ */
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+.sidebar li{
+
+    display:flex;
+    align-items:center;
+
+    gap:15px;
+
+    padding:16px;
+
+    margin-bottom:12px;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    color:#cbd5e1;
+
+    font-size:17px;
+
+}
+
+/* HOVER */
+
+.sidebar li:hover{
+
+    background:linear-gradient(
+    90deg,
+    #2563eb,
+    #7c3aed
+    );
+
+    transform:translateX(5px);
+
+    color:white;
+
+}
+
+/* ACTIVO */
+
+.sidebar .active{
+
+    background:linear-gradient(
+    90deg,
+    #2563eb,
+    #7c3aed
+    );
+
+    color:white;
+
+}
+
+/* ICONOS */
+
+.sidebar li i{
+
+    font-size:18px;
+
+}
+
+/* =========================================
+   MAIN
+========================================= */
+
+.main-content{
+
+    margin-left:240px;
+
+    width:100%;
+
+    padding:30px;
+
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero{
+
+    background:linear-gradient(
+    135deg,
+    #1d9bf0,
+    #6366f1
+    );
+
+    border-radius:28px;
+
+    padding:50px;
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.35);
+
+}
+
+/* TITULO */
+
+.hero h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+    font-weight:bold;
+
+}
+
+/* TEXTO */
+
+.hero p{
+
+    color:#e2e8f0;
+
+    font-size:18px;
+
+    max-width:700px;
+
+    line-height:1.6;
+
+}
+
+/* =========================================
+   CARRUSEL
+========================================= */
+
+.carousel-section{
+
+    margin-top:35px;
+
+    position:relative;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* CONTENEDOR */
+
+.carousel-container{
+
+    width:100%;
+
+    height:430px;
+
+    background:#020817;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    position:relative;
+
+    border:1px solid rgba(56,189,248,0.15);
+
+    box-shadow:
+    0 10px 35px rgba(0,0,0,0.45);
+
+}
+
+/* CARRUSEL */
+
+.carousel{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* IMAGEN PRINCIPAL */
+
+.main-carousel-image{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    transition:1s;
+
+}
+
+/* SIN IMÁGENES */
+
+.empty{
+
+    width:100%;
+    height:100%;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#94a3b8;
+
+    font-size:24px;
+
+}
+
+/* =========================================
+   FLECHAS
+========================================= */
+
+.arrow{
+
+    position:absolute;
+
+    z-index:20;
+
+    width:58px;
+    height:58px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#38bdf8;
+
+    color:white;
+
+    font-size:26px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    box-shadow:
+    0 5px 20px rgba(56,189,248,0.3);
+
+}
+
+/* HOVER */
+
+.arrow:hover{
+
+    transform:scale(1.1);
+
+    background:#0ea5e9;
+
+}
+
+/* IZQUIERDA */
+
+.left{
+
+    left:-25px;
+
+}
+
+/* DERECHA */
+
+.right{
+
+    right:-25px;
+
+}
+
+/* =========================================
+   TARJETAS
+========================================= */
+
+.cards{
+
+    margin-top:30px;
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+/* CARD */
+
+.card{
+
+    background:#020817;
+
+    padding:28px;
+
+    border-radius:22px;
+
+    border:1px solid rgba(56,189,248,0.15);
+
+    transition:0.3s;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.3);
+
+}
+
+/* HOVER */
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#38bdf8;
+
+}
+
+/* TITULO */
+
+.card h3{
+
+    margin-bottom:12px;
+
+    font-size:22px;
+
+}
+
+/* TEXTO */
+
+.card p{
+
+    color:#cbd5e1;
+
+    line-height:1.5;
+
+}
+
+/* =========================================
+   GALERÍA
+========================================= */
+
+.upload-section{
+
+    margin-top:35px;
+
+    background:#020817;
+
+    padding:30px;
+
+    border-radius:28px;
+
+    border:1px solid rgba(56,189,248,0.15);
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.35);
+
+}
+
+/* TITULO */
+
+.upload-section h2{
+
+    margin-bottom:10px;
+
+    font-size:30px;
+
+}
+
+/* TEXTO */
+
+.gallery-text{
+
+    color:#94a3b8;
+
+    margin-bottom:30px;
+
+    font-size:16px;
+
+}
+
+/* =========================================
+   LISTA DE IMÁGENES
+========================================= */
+
+.image-list{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fill,minmax(240px,1fr));
+
+    gap:22px;
+
+}
+
+/* TARJETA */
+
+.image-card{
+
+    background:#0f172a;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    border:1px solid rgba(255,255,255,0.05);
+
+    transition:0.3s;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,0.3);
+
+}
+
+/* HOVER */
+
+.image-card:hover{
+
+    transform:translateY(-6px);
+
+    border-color:#38bdf8;
+
+}
+
+/* IMAGEN */
+
+.image-card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:1000px){
+
+    .cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* TABLET */
+
+@media(max-width:900px){
+
+    .sidebar{
+
+        width:90px;
+
+    }
+
+    .logo h2{
+
+        display:none;
+
+    }
+
+    .sidebar li{
+
+        justify-content:center;
+
+    }
+
+    .sidebar li span{
+
+        display:none;
+
+    }
+
+    .main-content{
+
+        margin-left:90px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+}
+
+/* MÓVIL */
+
+@media(max-width:700px){
+
+    .main-content{
+
+        padding:15px;
+
+    }
+
+    .hero{
+
+        padding:30px;
+
+    }
+
+    .hero h1{
+
+        font-size:28px;
+
+    }
+
+    .hero p{
+
+        font-size:15px;
+
+    }
+
+    .carousel-container{
+
+        height:260px;
+
+    }
+
+    .arrow{
+
+        width:45px;
+        height:45px;
+
+        font-size:20px;
+
+    }
+
+    .left{
+
+        left:5px;
+
+    }
+
+    .right{
+
+        right:5px;
+
+    }
+
+    .upload-section{
+
+        padding:20px;
+
+    }
+
+}

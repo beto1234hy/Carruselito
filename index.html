@@ -1,0 +1,124 @@
+<!-- =========================================
+     GALERÍA Y SUBIDA
+========================================= -->
+
+<section class="upload-section">
+
+    <!-- TÍTULO -->
+
+    <h2>
+
+        🖼 Gestionar Galería
+
+    </h2>
+
+    <!-- TEXTO -->
+
+    <p class="gallery-text">
+
+        Selecciona imágenes desde tu computadora
+        para agregarlas temporalmente al carrusel.
+
+    </p>
+
+    <!-- =========================================
+         SUBIR IMÁGENES
+    ========================================= -->
+
+    <div class="upload-box">
+
+        <!-- INPUT OCULTO -->
+
+        <input
+        type="file"
+        id="imageInput"
+        accept="image/*"
+        multiple
+        hidden>
+
+        <!-- BOTÓN SELECCIONAR -->
+
+        <button
+        type="button"
+        id="selectBtn">
+
+            Seleccionar archivos
+
+        </button>
+
+        <!-- TEXTO -->
+
+        <span id="fileName">
+
+            Ningún archivo seleccionado
+
+        </span>
+
+        <!-- BOTÓN SUBIR -->
+
+        <button
+        type="button"
+        id="uploadBtn">
+
+            Subir imágenes
+
+        </button>
+
+    </div>
+
+    <!-- =========================================
+         LISTA DE IMÁGENES
+    ========================================= -->
+
+    <div
+    class="image-list"
+    id="imageList">
+
+    </div>
+
+</section>
+
+<!-- =========================================
+     SCRIPT PARA ABRIR EXPLORADOR
+========================================= -->
+
+<script>
+
+const imageInput =
+document.getElementById("imageInput");
+
+const selectBtn =
+document.getElementById("selectBtn");
+
+const fileName =
+document.getElementById("fileName");
+
+/* ABRIR EXPLORADOR */
+
+selectBtn.addEventListener("click",()=>{
+
+    imageInput.click();
+
+});
+
+/* MOSTRAR NOMBRE */
+
+imageInput.addEventListener("change",()=>{
+
+    if(imageInput.files.length > 0){
+
+        fileName.textContent =
+
+        imageInput.files.length +
+        " archivo(s) seleccionado(s)";
+
+    }else{
+
+        fileName.textContent =
+        "Ningún archivo seleccionado";
+
+    }
+
+});
+
+</script>
